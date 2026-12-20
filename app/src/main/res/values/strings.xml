@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">BP v5</string>
+    <string name="brand_bp">BP</string>
+    <string name="brand_version">v5</string>
+    <string name="brand_tagline">Business • Bookings • Community</string>
+    <string name="status_guest">GUEST MODE</string>
+    <string name="status_active">ACCOUNT ACTIVE</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_business">Business</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_store">Store</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_account">Account</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="hero_badge">BP MOBILE APP</string>
+    <string name="hero_title">Build your business. Connect. Grow.</string>
+    <string name="hero_subtitle">Manage customers, bookings, products, conversations and your account in one place.</string>
+    <string name="hero_cta">Create your account</string>
+    <string name="hero_cta_manage">Manage account</string>
+    <string name="wallet_demo_notice">Wallet and rewards are demonstration features stored on this device. Real deposits, transfers and payouts require a secure payment-provider integration and verified business account.</string>
+    <string name="local_mode_notice">This app runs in private on-device mode (cloud sync was declined). All accounts, bookings, store items, and community posts stay locally on this device.</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="action_new_booking">New booking</string>
+    <string name="action_add_item">Add store item</string>
+    <string name="action_wallet">Wallet</string>
+    <string name="metric_business_title">Business profile</string>
+    <string name="metric_business_sub">Showcase your services</string>
+    <string name="metric_bookings_title">Live bookings</string>
+    <string name="metric_bookings_sub">Booking requests</string>
+    <string name="metric_store_title">Online store</string>
+    <string name="metric_store_sub">Listed items</string>
+    <string name="metric_community_title">Community</string>
+    <string name="metric_community_sub">Posts &amp; comments</string>
+    <string name="home_business_account">Business account</string>
+    <string name="home_default_name">Your BP account</string>
+    <string name="home_default_sub">Create an account to get started</string>
+
+    <!-- Account -->
+    <string name="account_title">Account</string>
+    <string name="account_register_title">Create BP account</string>
+    <string name="account_signin_title">Sign in locally</string>
+    <string name="account_local_note">Local account details are stored only on this device with salted password hashing. Do not reuse a password from another service.</string>
+    <string name="account_signout">Sign out</string>
+
+    <!-- Business -->
+    <string name="business_title">Business profile</string>
+    <string name="business_save">Save business profile</string>
+    <string name="business_share_title">Share business profile</string>
+    <string name="business_share_sub">Create a shareable text summary for customers via WhatsApp, SMS, or any app.</string>
+    <string name="business_share_btn">Share details</string>
+    <string name="business_copy_btn">Copy summary</string>
+
+    <!-- Bookings -->
+    <string name="bookings_title">Live bookings</string>
+    <string name="bookings_add">New booking</string>
+    <string name="bookings_empty_title">No bookings yet</string>
+    <string name="bookings_empty_sub">Tap New booking to record a customer appointment, pickup, or service request.</string>
+
+    <!-- Store -->
+    <string name="store_title">Online store</string>
+    <string name="store_add">Add store item</string>
+    <string name="store_empty_title">No items listed yet</string>
+    <string name="store_empty_sub">Add your products and services with pricing to showcase in your store.</string>
+
+    <!-- Chat / Community -->
+    <string name="chat_title">Community board</string>
+    <string name="chat_notice">On-device community board: posts and comments are saved locally on this device. Cloud sync and multi-user chat are not enabled.</string>
+    <string name="chat_publish">Publish post</string>
+    <string name="chat_empty_title">Start the conversation</string>
+    <string name="chat_empty_sub">Share a business update, announcement, or note with your community board.</string>
+
+    <!-- Wallet -->
+    <string name="wallet_title">BP wallet &amp; rewards</string>
+    <string name="wallet_balance_label">Demo wallet balance</string>
+    <string name="wallet_demo_badge">DEMO • NOT REAL MONEY</string>
+    <string name="wallet_balance_note">This display does not represent a real bank or mobile-money account.</string>
+    <string name="wallet_deposit_tab">Deposit</string>
+    <string name="wallet_payout_tab">Payout</string>
+    <string name="wallet_deposit_btn">Create demo deposit request</string>
+    <string name="wallet_payout_btn">Create demo payout request</string>
+    <string name="wallet_pin_warning">Never enter your mobile-money PIN or one-time password.</string>
+    <string name="wallet_log_title">Request history</string>
+    <string name="wallet_log_empty">No demo wallet requests yet.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings &amp; privacy</string>
+    <string name="support_phone_1">0769 871726</string>
+    <string name="support_phone_2">0745 129941</string>
+    <string name="settings_export">Export my demo data (JSON)</string>
+    <string name="settings_clear">Clear this device\'s demo data</string>
+    <string name="settings_about_title">About BP v5</string>
+    <string name="settings_about_body">Business account management, live bookings, online store catalog, community board, and demo wallet interface for Uganda and East Africa.</string>
+</resources>

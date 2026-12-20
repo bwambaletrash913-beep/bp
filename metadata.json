@@ -1,0 +1,6 @@
+{
+  "name": "BP v5",
+  "description": "Manage your business profile, live bookings, online store items, community posts, and demo wallet in one place.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
